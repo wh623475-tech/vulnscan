@@ -1,0 +1,10 @@
+{
+    "tool": "VulnScan Lite",
+    "version": "3.0",
+    "scan_time": "2026-12-12T14:51:23.695722+00:00",
+    "overall_risk": "MEDIUM",
+    "security_score": 50,
+    "risk_score": 50,
+    "website": "https://example.com",
+    "report": "\n================================\n         VULNSCAN LITE\n================================\n\n===== WEBSITE INFORMATION =====\nWebsite: https://example.com\nFinal URL: https://example.com/\nStatus Code: 200\nHTTPS Enabled: True\nContent Type: text/html; charset=utf-8\nServer: cloudflare\n\n===== SECURITY HEADER ANALYSIS =====\n[MISSING] Content-Security-Policy\n[MISSING] X-Frame-Options\n[MISSING] X-Content-Type-Options\n[MISSING] Strict-Transport-Security\n\n===== RISK CLASSIFICATION =====\n[MEDIUM] Content-Security-Policy\n[LOW] X-Frame-Options\n[LOW] X-Content-Type-Options\n[MEDIUM] Strict-Transport-Security\n\nTotal findings: 4\n\n===== RISK SUMMARY =====\nLOW Risk: 2\nMEDIUM Risk: 2\nTotal Findings: 4\n\n===== OVERALL RISK RATING =====\nOverall Risk: MEDIUM\nRisk Score: 50 / 100\nSecurity Score: 50 /100\n\n===== SSL CERTIFICATE REPORT =====\nCertificate issuer: ((('countryName', 'US'),), (('organizationName', 'SSL Corporation'),), (('commonName', 'Cloudflare TLS Issuing ECC CA 3'),))\nValid until: 2027-02-22 23:53:08+00:00\nDays remaining: 72\n[OK] Certificate is currently valid\n\n================================\n          SCAN COMPLETED\n================================\n"
+}

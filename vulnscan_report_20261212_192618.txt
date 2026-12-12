@@ -1,0 +1,46 @@
+
+================================
+         VULNSCAN LITE
+================================
+
+===== WEBSITE INFORMATION =====
+Website: https://wikipedia.com
+Final URL: https://www.wikipedia.org/
+Status Code: 403
+HTTPS Enabled: True
+Content Type: text/plain
+Server: HAProxy
+
+===== SECURITY HEADER ANALYSIS =====
+[MISSING] Content-Security-Policy
+[MISSING] X-Frame-Options
+[MISSING] X-Content-Type-Options
+[MISSING] Strict-Transport-Security
+
+===== RISK CLASSIFICATION =====
+[MEDIUM] Content-Security-Policy
+[LOW] X-Frame-Options
+[LOW] X-Content-Type-Options
+[MEDIUM] Strict-Transport-Security
+
+Total findings: 4
+
+===== RISK SUMMARY =====
+LOW Risk: 2
+MEDIUM Risk: 2
+Total Findings: 4
+
+===== OVERALL RISK RATING =====
+Overall Risk: MEDIUM
+Risk Score: 50 / 100
+Security Score: 50 /100
+
+===== SSL CERTIFICATE REPORT =====
+Certificate issuer: ((('countryName', 'US'),), (('organizationName', "Let's Encrypt"),), (('commonName', 'YE1'),))
+Valid until: 2027-03-03 18:11:15+00:00
+Days remaining: 81
+[OK] Certificate is currently valid
+
+================================
+          SCAN COMPLETED
+================================
